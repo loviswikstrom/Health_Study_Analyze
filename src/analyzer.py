@@ -4,8 +4,9 @@ import viz
 
 class HealthAnalyzer:
     """
-    En klass som samlar metoder för att förbereda och genomföra analys för de frågor vi vill svar på i hälsodata.
-    Använder funktioner från metrics.py samt viz.py för beräkningar och visualiseringar.
+    En klass som samlar metoder för analys av hälsodata.
+    Använder funktioner från metrics.py och viz.py
+    för beräkningar och visualiseringar.
     """
     def __init__(self, data: pd.DataFrame):
         """
